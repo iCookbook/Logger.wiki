@@ -1,8 +1,9 @@
 ## Useful links
 
-* [Cookbook App](https://github.com/iCookbook)
-* [Author](https://github.com/htmlprogrammist)
+* [📔 Cookbook App](https://github.com/iCookbook)
+* [👨‍💻 Author](https://github.com/htmlprogrammist)
+* [🍎 API docs](https://developer.edamam.com/edamam-docs-recipe-api)
 
 ## Contact me
 
-Telegram/VK: egbad
+In [Telegram](t.me/egbad) - egbad
