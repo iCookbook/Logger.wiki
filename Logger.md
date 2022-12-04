@@ -22,7 +22,7 @@ Creates log with provided information.
 static func createLog(logType: LogType, message: @autoclosure () -> String, shouldLogContext: Bool, context: Context = Context()) -> String
 ```
 
-## `debugPrint`
+## debugPrint(message:)
 
 Prints message when debug mode is active.
 
