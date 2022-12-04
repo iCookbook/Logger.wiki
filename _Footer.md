@@ -6,4 +6,4 @@
 
 ## Contact me
 
-In [Telegram](t.me/egbad) - egbad
+In [Telegram](https://t.me/egbad) - egbad
