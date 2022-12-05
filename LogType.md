@@ -2,6 +2,8 @@
 
 Enumeration that represents different types of logs. It has 3 cases:
 
+## Cases
+
 ### Info
 
 The informative log level.
