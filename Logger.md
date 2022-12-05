@@ -12,6 +12,15 @@ Writes a message to the log using the specified log type.
 public static func log(_ message: @autoclosure () -> String, logType: LogType, shouldLogContext: Bool = true, file: String = #fileID, function: String = #function, line: Int = #line)
 ```
 
+### Parameters:
+
+- `message`: log message
+- `logType`: log type.
+- `shouldLogContext`: defines whether to log `Context` or not.
+- `file`: The name of the file and module in which it appears.
+- `function`: The name of the declaration in which it appears.
+- `line`: The line number on which it appears.
+
 ## createLog(logType:shouldLogContext:context:)
 
 Creates log with provided information.
@@ -22,6 +31,16 @@ Creates log with provided information.
 static func createLog(logType: LogType, message: @autoclosure () -> String, shouldLogContext: Bool, context: Context = Context()) -> String
 ```
 
+### Parameters:
+
+- `message`: log message
+- `logType`: log type.
+- `shouldLogContext`: defines whether to log `Context` or not.
+- `file`: The name of the file and module in which it appears.
+- `function`: The name of the declaration in which it appears.
+- `line`: The line number on which it appears.
+
+
 ## debugPrint(message:)
 
 Prints message when debug mode is active.
@@ -31,3 +50,7 @@ Prints message when debug mode is active.
 ```swift
 private static func debugPrint(_ message: String)
 ```
+
+### Parameters:
+
+- `message`: log message with `String` type to print
