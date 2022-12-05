@@ -21,6 +21,10 @@ public static func log(_ message: @autoclosure () -> String, logType: LogType, s
 - `function`: The name of the declaration in which it appears.
 - `line`: The line number on which it appears.
 
+> `message` is a closure in order to add the ability to create a string to log inside method's calling.
+> 
+> It is `@autoclosure` in order to simplify usage. More on [Swift Docs](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)
+
 ## createLog(logType:shouldLogContext:context:)
 
 Creates log with provided information.
@@ -40,6 +44,7 @@ static func createLog(logType: LogType, message: @autoclosure () -> String, shou
 - `function`: The name of the declaration in which it appears.
 - `line`: The line number on which it appears.
 
+> This method has `internal` access-level in order to call it inside unit-tests.
 
 ## debugPrint(message:)
 
